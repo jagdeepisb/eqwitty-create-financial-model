@@ -1,6 +1,6 @@
 {
   "repository": "eqwitty-create-financial-model",
-  "website_sha256": "ac1b335e9d7776b69b84701df822bb275a756aaa827754deee7c33d04251c664",
+  "website_sha256": "db96253a6e4d60c272a69cceae9b3edf84587e2f93705b83dc695ea289a5638e",
   "master_sha256": "821c9861d902b41ed12ba29d664a2b24af566b15cdb04327c01b9e20ec4baadc",
   "required": [
     "AGENTS.md",
@@ -20,7 +20,7 @@
   "files_sha256": {
     "AGENTS.md": "6946f74d4b9e96917a922cda2d5311bbd3eac41d667a1f48255ada767e5545d3",
     "README.md": "64a9aceae4591ab3eab4068b3865aec22dec4160cba2bde7aa7f8384599886fc",
-    "prompts/website.md": "ac1b335e9d7776b69b84701df822bb275a756aaa827754deee7c33d04251c664",
+    "prompts/website.md": "db96253a6e4d60c272a69cceae9b3edf84587e2f93705b83dc695ea289a5638e",
     "prompts/master.md": "821c9861d902b41ed12ba29d664a2b24af566b15cdb04327c01b9e20ec4baadc",
     "methodology.md": "7c89cf2da8903835aed9ad0c066b043bb296ffc3df659a5589c558803af67cfe",
     "templates/decision-record.md": "4c6a141e6324e0d14aa1d677fdf849d637685d8da6f900544ca4d64812411745",
