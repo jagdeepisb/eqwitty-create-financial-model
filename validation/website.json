@@ -1,0 +1,35 @@
+{
+  "repository": "eqwitty-create-financial-model",
+  "website_sha256": "ac1b335e9d7776b69b84701df822bb275a756aaa827754deee7c33d04251c664",
+  "master_sha256": "821c9861d902b41ed12ba29d664a2b24af566b15cdb04327c01b9e20ec4baadc",
+  "required": [
+    "AGENTS.md",
+    "README.md",
+    "prompts/website.md",
+    "prompts/master.md",
+    "methodology.md",
+    "templates/decision-record.md",
+    "RELEASE.md",
+    "workpapers/drivers.md",
+    "workpapers/monthly-model.md",
+    "workpapers/cash-13-weeks.md",
+    "workpapers/order-ceiling.md",
+    "workpapers/forecast-evidence.md",
+    "templates/model-review.md"
+  ],
+  "files_sha256": {
+    "AGENTS.md": "6946f74d4b9e96917a922cda2d5311bbd3eac41d667a1f48255ada767e5545d3",
+    "README.md": "0eedce34f7bc2e5e2ba9d9b28645d0582ef872622d6d9243a0dbf343d3a3d238",
+    "prompts/website.md": "ac1b335e9d7776b69b84701df822bb275a756aaa827754deee7c33d04251c664",
+    "prompts/master.md": "821c9861d902b41ed12ba29d664a2b24af566b15cdb04327c01b9e20ec4baadc",
+    "methodology.md": "7c89cf2da8903835aed9ad0c066b043bb296ffc3df659a5589c558803af67cfe",
+    "templates/decision-record.md": "4c6a141e6324e0d14aa1d677fdf849d637685d8da6f900544ca4d64812411745",
+    "RELEASE.md": "b88f0add1007cc3b5e398694a81069a46a8cc95ec0cdc8c0ffe0f0cbd94cc369",
+    "workpapers/drivers.md": "33e0adc7df8483ead4ade038390e8ff9aae3988c44dc1c52b705ad57364df0d6",
+    "workpapers/monthly-model.md": "f67cf790daf01b72cdcb4d0523b2f416f0ec10f9b84bde9d7fa9bf545a590419",
+    "workpapers/cash-13-weeks.md": "17f99ce75bf440354d3d9d13228f8a5eb02d251eb728c5a620521f09688a6443",
+    "workpapers/order-ceiling.md": "5c3e5db7806942eee01317070efa9162d8569c9163023d3fa252eae13972679f",
+    "workpapers/forecast-evidence.md": "04c410dc10622b15935972705dcbde0e0143fe8b07bb1777d9fdc46aa3e60ace",
+    "templates/model-review.md": "989b44aa00d85064577cffbbca1b4eb3e8f45410dc1607e6682eaf88f3b56e74"
+  }
+}

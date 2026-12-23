@@ -1,0 +1,46 @@
+{
+  "currency": "GBP",
+  "decimal_places": 0,
+  "as_of": "2030-04-01",
+  "opening_unrestricted": 10650,
+  "floor": 3450,
+  "capacity_units": 120,
+  "requested_units": 100,
+  "events": [
+    {
+      "date": "2030-04-02",
+      "id": "payroll",
+      "base_cash": -1900,
+      "setup_outflow": 0,
+      "unit_outflow": 0
+    },
+    {
+      "date": "2030-04-02",
+      "id": "order",
+      "base_cash": 0,
+      "setup_outflow": 240,
+      "unit_outflow": 40
+    },
+    {
+      "date": "2030-04-03",
+      "id": "rent",
+      "base_cash": -1700,
+      "setup_outflow": 0,
+      "unit_outflow": 0
+    },
+    {
+      "date": "2030-04-03",
+      "id": "receipt",
+      "base_cash": 3100,
+      "setup_outflow": 0,
+      "unit_outflow": 0
+    },
+    {
+      "date": "2030-04-04",
+      "id": "dispatch",
+      "base_cash": -420,
+      "setup_outflow": 0,
+      "unit_outflow": 15
+    }
+  ]
+}

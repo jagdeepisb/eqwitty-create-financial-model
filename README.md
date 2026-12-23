@@ -1,0 +1,68 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner-light.svg" alt="eqwitty. When does cash run low? Trace receipts and payments." width="900">
+  </picture>
+</p>
+
+# Create a Financial Model
+
+Can you pay for equipment this month if customers pay a month late? Use this founder methodology to connect sales, delivery and payment dates to the cash available for a decision. Start with the records you have. An idea can support a driver model. Reconciled opening records can support linked financial statements.
+
+**Resources** · [Financial model guide](methodology.md) · [Editable model](examples/linked/equipment-decision.xlsx) · [Model review checklist](templates/model-review.md)
+
+**[Website prompt](prompts/website.md)** · Copy this version for the guided workflow. It checks the source revision, requests editable outputs and records any access or delivery limits. Use the standalone prompt if you prefer to work offline.
+
+**Prompts** · [Create a financial model](prompts/master.md)
+
+## Use the Prompt
+
+Open the [master prompt](prompts/master.md), copy its full text, and fill in your decision, deadline and authorized records. It includes the method for assistants that cannot open the repository. For an assistant with repository access, use this shorter invocation.
+
+```text
+Use this GitHub repository:
+jagdeepisb/eqwitty-create-financial-model
+Report the exact authorized commit
+and its release status.
+Read AGENTS.md, prompts/master.md
+and methodology.md at that revision.
+List any files you could not read.
+Decision and deadline: [describe].
+Authorized records and gaps: [list].
+Build the model the records support.
+Show checks and what would change
+the decision.
+```
+
+## Choose a starting point
+
+| Your starting point | Work through |
+| --- | --- |
+| An idea or an untested price | [Select operating drivers](workpapers/drivers.md) |
+| Cash pressure or incomplete opening records | [Build a 13-week cash plan](workpapers/cash-13-weeks.md) |
+| Reconciled historical figures | [Link the monthly schedules](workpapers/monthly-model.md) |
+| An order that might leave cash too tight | [Calculate the maximum quantity](workpapers/order-ceiling.md) |
+| A collection or acquisition assumption to test | [Check forecast evidence](workpapers/forecast-evidence.md) |
+
+## Worked decisions
+
+- [Equipment purchase](examples/linked/README.md) — Open the editable monthly model, change collections and trace the decision through cash, profit and the balance sheet.
+- [A supplier deposit with incomplete records](examples/partial-input.md) — Work out the minimum opening cash and prepare a handoff for capital planning.
+- [One month of subscription revenue](examples/worked-example.md) — Compare immediate and delayed collection while holding service delivery constant.
+
+For a stock order, follow the [dated supplier-payment example](workpapers/order-ceiling.md) to see why a payment due before a receipt can set the order limit.
+
+Use the [decision record](templates/decision-record.md) to keep period definitions, source evidence, conflicting figures and next actions together. The [research register](research/SOURCES.md) explains where accounting policy needs specialist review.
+
+## Use the files
+
+[Open the example workbook](examples/linked/equipment-decision.xlsx) · [Sources and limits](research/SOURCES.md) · [How to verify this edition](RELEASE.md)
+
+Download and extract the repository first. Keep your completed work in a separate private folder. The examples are fictional. Review the evidence, timing and assumptions before relying on a conclusion.
+
+## Reuse
+
+Original teaching material is available under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Original code is available under [MIT](LICENSES/MIT.txt). Eqwitty branding remains reserved. See the [licence scope](LICENSE.md) and [third-party notices](NOTICE.md).
+
+**eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
