@@ -12,7 +12,7 @@ Can you pay for equipment this month if customers pay a month late? Use this fou
 
 **Resources** · [Financial model guide](methodology.md) · [Editable model](examples/linked/equipment-decision.xlsx) · [Model review checklist](templates/model-review.md)
 
-**[Website prompt](prompts/website.md)** · Copy this version for the guided workflow. It checks the source revision, requests editable outputs and records any access or delivery limits. Use the standalone prompt if you prefer to work offline.
+Copy the [full prompt](prompts/website.md) into a private assistant and add your decision and available records. You can leave the version out. The assistant checks the latest published stable edition by default. If access or verification fails, it can still complete the supported work from the prompt and should explain the limits.
 
 **Prompts** · [Create a financial model](prompts/master.md)
 
@@ -23,8 +23,7 @@ Open the [master prompt](prompts/master.md), copy its full text, and fill in you
 ```text
 Use this GitHub repository:
 jagdeepisb/eqwitty-create-financial-model
-Report the exact authorized commit
-and its release status.
+Check the latest stable release unless I specify a revision. Verify its full commit and required files. If unavailable, disclose the gap and ask for the full offline prompt.
 Read AGENTS.md, prompts/master.md
 and methodology.md at that revision.
 List any files you could not read.
@@ -68,3 +67,9 @@ Original methodology, educational content, prompts and instructional templates u
 See the [licensing guide](LICENSE.md) for attribution and mixed files, and [notices](NOTICE.md) for credits and third-party rights.
 
 **eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
+
+## Monthly cash and first breach
+
+Opening unrestricted cash of 104 and a reserve of 20 with three monthly outflows of 28, 28 and 29 leaves 19 in month three. Cutting the last outflow by one meets the reserve exactly.
+
+Use this fictional check before relying on the editable [decision record](templates/decision-record.md). The [automated example](tests/test_decision_check.py) shows the inputs and expected result.

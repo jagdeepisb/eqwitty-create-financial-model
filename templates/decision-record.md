@@ -63,3 +63,13 @@ Delay one receipt, alter closing bank by one unit, then restore. Reconcile indiv
 | | | | | | | | |
 
 Record the weakest printed size, actual fonts, unresolved exceptions and release status. Keep this sheet private.
+
+## Decision check
+
+Use dated monthly columns and mark the actual-to-forecast boundary. Link volume, price, delivery cost, collection and payment lags, inventory, working capital, capital spending, financing and tax to cash and supported statements. Separate restricted and pass-through balances from spendable cash. Include base, delayed and downside cases. Rebuild each month independently from opening cash and clearing events. Identify the first negative reserve headroom using unrounded amounts. Sum monthly flows and carry year-end balances for stocks. Show each full-precision variance, explicit tolerance and cause before rounding. Verify the changed month, annual result, cash minimum and first breach after a driver edit. Withhold affected outputs on missing inputs or unexplained differences.
+
+Period | actual or forecast | driver and unit | cash impact | unrestricted close | reserve | headroom | independent result | raw variance | cause | action
+
+Compare the expected source count with loaded and processed rows. State all row or event limits. Expand formulas, checks, charts and print ranges for the full dataset or withhold the affected result. Never truncate silently. For each shared figure record source locator, entity, period, currency, unit, claim, output, variance and explanation. Preserve both values when sources disagree. Show what changes the decision.
+
+Expected rows | loaded | processed | limits and exceptions | affected result | review owner and date

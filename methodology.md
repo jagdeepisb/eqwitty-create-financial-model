@@ -63,3 +63,9 @@ Deliver the decision and its conditions, linked model or cell-level build specif
 <!-- end shared decision protocol -->
 
 For use on a new model, copy the [decision record](templates/decision-record.md) and apply the [model review checklist](templates/model-review.md) before sharing conclusions. The [research register](research/SOURCES.md) identifies which judgments require specialist interpretation.
+
+## Verify the decision before handoff
+
+Use dated monthly columns and mark the actual-to-forecast boundary. Link volume, price, delivery cost, collection and payment lags, inventory, working capital, capital spending, financing and tax to cash and supported statements. Separate restricted and pass-through balances from spendable cash. Include base, delayed and downside cases. Rebuild each month independently from opening cash and clearing events. Identify the first negative reserve headroom using unrounded amounts. Sum monthly flows and carry year-end balances for stocks. Show each full-precision variance, explicit tolerance and cause before rounding. Verify the changed month, annual result, cash minimum and first breach after a driver edit. Withhold affected outputs on missing inputs or unexplained differences.
+
+Compare the expected source count with loaded and processed rows. State all row or event limits. Expand formulas, checks, charts and print ranges for the full dataset or withhold the affected result. Never truncate silently. For each shared figure record source locator, entity, period, currency, unit, claim, output, variance and explanation. Preserve both values when sources disagree. Show what changes the decision.

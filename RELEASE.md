@@ -1,6 +1,14 @@
 # Create a Financial Model
 
-## Educational preview
+## Using a verified edition
+
+Choose the latest published stable release on GitHub or request a specific revision. A branch or unpublished commit is a candidate. Check the tag and release status before describing any copy as stable. Download the source ZIP, extract it and open [the guide](README.md). The full [website prompt](prompts/website.md) also works offline.
+
+### Changes since the third preview
+
+Monthly cash and first breach. Both prompts now use stable release discovery, honour explicit revisions, check input counts and reconcile claims across outputs. The worked check in the guide is fictional.
+
+### Limits
 
 Use this edition to prepare a working document. The examples are fictional and the material does not establish professional approval, suitability for a particular business or comparable performance across AI providers.
 
@@ -13,3 +21,9 @@ Use this edition to prepare a working document. The examples are fictional and t
 The native workbook checks use LibreOffice Calc and openpyxl. Recalculate on a separate copy and keep the original workbook unchanged.
 
 Keep sensitive information outside the repository. For terms of reuse see [licences](LICENSE.md) and [attribution](NOTICE.md).
+
+## Maintainer release procedure
+
+Check the current main commit, available tags, licence notices, examples, reader where provided, test logs, visitor acceptance and compatibility with the approved website import before authorising publication. Keep review records private. The workflow verifies changes without publishing on ordinary pushes and pull requests. To publish v0.1.0 from main after acceptance, run the workflow on main with the exact approved commit in the release_sha field. An authorised single-parent push to main with the exact message “Publish eqwitty-create-financial-model v0.1.0 after validation” also requests publication. A tag conflict stops the workflow. Inspect any partial release before retrying. Never move a tag or overwrite an earlier release.
+
+Confirm the stable endpoint, tag target, downloads and hashes against the approved commit after publication. A green test job alone does not establish user acceptance.
